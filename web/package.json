@@ -1,0 +1,21 @@
+{
+  "name": "docreader-pro-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Moteur de lecture 100 % hors-ligne de DocReader Pro (PDF, Word, Excel, PowerPoint, texte)",
+  "scripts": {
+    "build": "node build.mjs",
+    "build:android": "node build.mjs --android",
+    "dev": "node build.mjs --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "jszip": "^3.10.1",
+    "pdfjs-dist": "^6.2.108"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "typescript": "^5.6.0"
+  }
+}
